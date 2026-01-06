@@ -65,4 +65,4 @@ times, states = sim.simulate(t_span=(0, 30*24*3600), n_points=1000)
 
 * [PyPI Package](https://pypi.org/project/cosmic-unified-sim/)
 * [GitHub Repository](https://github.com/xtimon/unified-sim)
-* [Full Documentation](https://unified-sim.readthedocs.io/)
+* [Full Documentation](https://cosmic-unified-sim.readthedocs.io/)
