@@ -1,37 +1,37 @@
 # Unified Cosmological Simulation Framework
 
 A comprehensive Python library for cosmological simulations combining:
-- **Quantum mechanics** and emergence
-- **N-body** celestial dynamics
-- **Coherence** evolution
-- **Matter genesis** in early universe
-- **Holographic** information analysis
+* **Quantum mechanics** and emergence
+* **N-body** celestial dynamics
+* **Coherence** evolution
+* **Matter genesis** in early universe
+* **Holographic** information analysis
 
 ## Quick Links
 
 ### Getting Started
-- [Installation](installation)
-- [Quick Start Guide](quickstart)
+* [[Installation]]
+* [[Quickstart|Quick Start Guide]]
 
 ### Tutorials
-- [Quantum Basics](tutorials-quantum_basics)
-- [N-Body Simulation](tutorials-nbody_simulation)
-- [Coherence Evolution](tutorials-coherence_evolution)
-- [Custom Integrators](tutorials-custom_integrators)
-- [Visualization Guide](tutorials-visualization_guide)
-- [GPU Acceleration](tutorials-gpu_acceleration)
+* [[tutorials-quantum_basics|Quantum Basics]]
+* [[tutorials-nbody_simulation|N-Body Simulation]]
+* [[tutorials-coherence_evolution|Coherence Evolution]]
+* [[tutorials-custom_integrators|Custom Integrators]]
+* [[tutorials-visualization_guide|Visualization Guide]]
+* [[tutorials-gpu_acceleration|GPU Acceleration]]
 
 ### API Reference
-- [Quantum Module](api-quantum)
-- [Cosmic Module](api-cosmic)
-- [Coherence Module](api-coherence)
-- [Genesis Module](api-genesis)
-- [Holographic Module](api-holographic)
-- [Core Utilities](api-core)
+* [[api-quantum|Quantum Module]]
+* [[api-cosmic|Cosmic Module]]
+* [[api-coherence|Coherence Module]]
+* [[api-genesis|Genesis Module]]
+* [[api-holographic|Holographic Module]]
+* [[api-core|Core Utilities]]
 
 ### Development
-- [Contributing](contributing)
-- [Changelog](changelog)
+* [[Contributing]]
+* [[Changelog]]
 
 ## Installation
 
@@ -63,6 +63,6 @@ times, states = sim.simulate(t_span=(0, 30*24*3600), n_points=1000)
 
 ## Links
 
-- [PyPI Package](https://pypi.org/project/cosmic-unified-sim/)
-- [GitHub Repository](https://github.com/xtimon/cosmic-unified-sim)
-- [Full Documentation](https://cosmic-unified-sim.readthedocs.io/)
+* [PyPI Package](https://pypi.org/project/cosmic-unified-sim/)
+* [GitHub Repository](https://github.com/xtimon/unified-sim)
+* [Full Documentation](https://unified-sim.readthedocs.io/)

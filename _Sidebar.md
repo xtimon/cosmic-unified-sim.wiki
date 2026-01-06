@@ -1,30 +1,30 @@
 ## Navigation
 
-**[Home](Home)**
+**[[Home]]**
 
 ### Getting Started
-- [Installation](installation)
-- [Quick Start](quickstart)
+* [[Installation]]
+* [[Quickstart|Quick Start]]
 
 ### Tutorials
-- [Quantum Basics](tutorials-quantum_basics)
-- [N-Body Simulation](tutorials-nbody_simulation)
-- [Coherence Evolution](tutorials-coherence_evolution)
-- [Custom Integrators](tutorials-custom_integrators)
-- [Visualization](tutorials-visualization_guide)
-- [Multiverse Analysis](tutorials-multiverse_analysis)
-- [GPU Acceleration](tutorials-gpu_acceleration)
-- [Extending](tutorials-extending_framework)
-- [Performance](tutorials-performance_optimization)
+* [[tutorials-quantum_basics|Quantum Basics]]
+* [[tutorials-nbody_simulation|N-Body Simulation]]
+* [[tutorials-coherence_evolution|Coherence Evolution]]
+* [[tutorials-custom_integrators|Custom Integrators]]
+* [[tutorials-visualization_guide|Visualization]]
+* [[tutorials-multiverse_analysis|Multiverse Analysis]]
+* [[tutorials-gpu_acceleration|GPU Acceleration]]
+* [[tutorials-extending_framework|Extending]]
+* [[tutorials-performance_optimization|Performance]]
 
 ### API Reference
-- [Quantum](api-quantum)
-- [Cosmic](api-cosmic)
-- [Coherence](api-coherence)
-- [Genesis](api-genesis)
-- [Holographic](api-holographic)
-- [Core](api-core)
+* [[api-quantum|Quantum]]
+* [[api-cosmic|Cosmic]]
+* [[api-coherence|Coherence]]
+* [[api-genesis|Genesis]]
+* [[api-holographic|Holographic]]
+* [[api-core|Core]]
 
 ### Development
-- [Contributing](contributing)
-- [Changelog](changelog)
+* [[Contributing]]
+* [[Changelog]]
